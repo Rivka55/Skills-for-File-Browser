@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self';"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Files Browser Agent</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div>
+          <h1>Files Browser Agent</h1>
+          <p class="subtitle">Local chat powered by your LLM provider</p>
+        </div>
+        <div id="status" class="status">Connecting…</div>
+      </header>
+
+      <aside class="skills-panel">
+        <h2>Skills</h2>
+        <ul id="skills-list"></ul>
+      </aside>
+
+      <main class="chat-panel">
+        <div id="messages" class="messages" aria-live="polite"></div>
+        <form id="chat-form" class="composer">
+          <textarea
+            id="prompt"
+            rows="2"
+            placeholder="Ask anything… e.g. refactor this TypeScript function"
+            autofocus
+          ></textarea>
+          <button id="send" type="submit">Send</button>
+        </form>
+        <p id="error" class="error" hidden></p>
+      </main>
+    </div>
+    <script src="renderer.js"></script>
+  </body>
+</html>
