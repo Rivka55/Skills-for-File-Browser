@@ -268,6 +268,12 @@ curl http://127.0.0.1:11434/api/tags
 
 ---
 
+## Application Preview
+
+![Application Preview](./renderer/image/1.png)
+
+---
+
 ## License
 
 Educational / coursework project — use and adapt as needed for learning Agent Skills, tool calling, and local LLM integration.
